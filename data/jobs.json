@@ -1,14 +1,26 @@
 [
   {
-    "job_title": "Data Engineering Associate",
-    "company_name": "SAP",
+    "job_title": "Graduate Data Engineer",
+    "company_name": "Dun & Bradstreet",
+    "location": "Dublin, County Dublin, Ireland",
+    "employment_type": "Internship",
+    "seniority_level": "Internship",
+    "date_posted": "2026-12-21",
+    "number_of_applicants": "170",
+    "job_link": "https://ie.linkedin.com/jobs/view/graduate-data-engineer-at-dun-bradstreet-4502886400?position=2&pageNum=0&refId=dxMNUpNTug3ujW7yxV7i4A%3D%3D&trackingId=Nddu5YKSMChj6TKBvv%2BFvQ%3D%3D",
+    "match_score": 35,
+    "fit_reason": "Weak fit: limited skill overlap or seniority mismatch."
+  },
+  {
+    "job_title": "Data Analyst",
+    "company_name": "Ornua",
     "location": "Dublin, County Dublin, Ireland",
     "employment_type": "Full-time",
-    "seniority_level": "Associate",
-    "date_posted": "2026-12-03",
+    "seniority_level": "Not Applicable",
+    "date_posted": "2026-12-21",
     "number_of_applicants": "200",
-    "job_link": "https://ie.linkedin.com/jobs/view/data-engineering-associate-at-sap-4495742459?position=2&pageNum=0&refId=cvcFuZaYYisqbN8NVvoi9g%3D%3D&trackingId=d7JhO39ZEJnc1oCjgwwztg%3D%3D",
-    "match_score": 30,
+    "job_link": "https://ie.linkedin.com/jobs/view/data-analyst-at-ornua-4504038479?position=1&pageNum=0&refId=dxMNUpNTug3ujW7yxV7i4A%3D%3D&trackingId=6LvViKCuaFClOE6v6Sl0Qw%3D%3D",
+    "match_score": 15,
     "fit_reason": "Weak fit: limited skill overlap or seniority mismatch."
   }
 ]
